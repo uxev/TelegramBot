@@ -1,0 +1,21 @@
+{
+    "name": "uxev/telegrambot",
+    "type": "library",
+    "description": "Library for building telegram bots",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Uxev\\TelegramBot\\": "src/"
+        },
+        "classmap": [
+            "src/"
+        ]
+    },
+    "require": {
+        "php": "^7.2.5 || ^8.0",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "scripts": {
+        "tests": "php tests/test.php"
+    }
+}
